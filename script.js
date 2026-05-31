@@ -223,7 +223,7 @@ function drawGraph(volume){
     // ===== Adiabatic label rotated along curve =====
 
     {
-        const Vlabel = 6.0;
+        const Vlabel = 5.0;
 
         const P = Kadiabatic / Math.pow(Vlabel, gamma);
 
